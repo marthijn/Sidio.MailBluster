@@ -30,20 +30,12 @@
         <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
         <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.0" />
         <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
-        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
         <PackageReference Include="Polly" Version="8.9.1" />
         <PackageReference Include="Reqnroll" Version="3.3.4" />
         <PackageReference Include="Reqnroll.Microsoft.Extensions.DependencyInjection" Version="3.3.4" />
         <PackageReference Include="Reqnroll.xUnit.v3" Version="3.3.4" />
-        <PackageReference Include="xunit.v3" Version="3.2.2" />
-        <PackageReference Include="coverlet.collector" Version="10.1.0">
-            <PrivateAssets>all</PrivateAssets>
-            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-        </PackageReference>
-        <PackageReference Include="coverlet.msbuild" Version="10.1.0">
-            <PrivateAssets>all</PrivateAssets>
-            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-        </PackageReference>
+        <PackageReference Include="xunit.v3.mtp-v2" Version="3.2.2" />
+        <PackageReference Include="coverlet.MTP" Version="8.0.1" />
     </ItemGroup>
 
     <ItemGroup>

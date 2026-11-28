@@ -40,17 +40,11 @@ jobs:
       - name: Build
         run: dotnet build --configuration Release
       - name: Test with dotnet
-        run: dotnet test --configuration Release
-          /p:CollectCoverage=true
-          /p:CoverletOutputFormat="\"cobertura,json\""
-          /p:CoverletOutput=coverage/
-          /p:IncludeTestAssembly=false
-          /p:ExcludeByAttribute="System.CodeDom.Compiler.GeneratedCodeAttribute"
-          /p:ExcludeByFile="**/*.cshtml"
+        run: dotnet test --configuration Release --results-directory-layout per-module -- --coverlet --coverlet-output-format cobertura --coverlet-output-format json --coverlet-exclude-by-attribute System.CodeDom.Compiler.GeneratedCodeAttribute --coverlet-exclude-by-file "**/*.cshtml"
       - name: ReportGenerator
         uses: danielpalme/ReportGenerator-GitHub-Action@v5
         with:
-          reports: src/**/coverage/*.cobertura.xml
+          reports: TestResults/**/coverage.cobertura.xml
           targetdir: coveragereport/
           reporttypes: "Cobertura"
       - name: Upload artifact
