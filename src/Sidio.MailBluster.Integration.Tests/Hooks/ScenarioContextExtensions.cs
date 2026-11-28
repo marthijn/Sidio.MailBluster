@@ -1,5 +1,3 @@
-﻿using Xunit.Abstractions;
-
 namespace Sidio.MailBluster.Integration.Tests.Hooks;
 
 internal static class ScenarioContextExtensions

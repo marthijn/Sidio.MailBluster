@@ -1,6 +1,5 @@
 ﻿using Sidio.MailBluster.Integration.Tests.Context;
 using Sidio.MailBluster.Integration.Tests.Repositories;
-using Xunit.Abstractions;
 
 namespace Sidio.MailBluster.Integration.Tests.Hooks.Fields;
 

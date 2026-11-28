@@ -13,27 +13,27 @@
 using Reqnroll;
 namespace Sidio.MailBluster.Integration.Tests.Features
 {
-    
+
     
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Reqnroll", "3.0.0.0")]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     [global::Xunit.TraitAttribute("Category", "products")]
-    public partial class CRUDOperationsForProductsFeature : object, global::Xunit.IClassFixture<CRUDOperationsForProductsFeature.FixtureData>, global::Xunit.IAsyncLifetime
+    public partial class CRUDOperationsForProductsFeature : object, Xunit.IClassFixture<CRUDOperationsForProductsFeature.FixtureData>, Xunit.IAsyncLifetime
     {
         
         private global::Reqnroll.ITestRunner testRunner;
         
+        private Xunit.ITestOutputHelper _testOutputHelper;
+
         private static string[] featureTags = new string[] {
                 "products"};
         
         private static global::Reqnroll.FeatureInfo featureInfo = new global::Reqnroll.FeatureInfo(new global::System.Globalization.CultureInfo("en-US"), "Features", "CRUD operations for products", null, global::Reqnroll.ProgrammingLanguage.CSharp, featureTags, InitializeCucumberMessages());
         
-        private global::Xunit.Abstractions.ITestOutputHelper _testOutputHelper;
-        
 #line 1 "Products.feature"
 #line hidden
         
-        public CRUDOperationsForProductsFeature(CRUDOperationsForProductsFeature.FixtureData fixtureData, global::Xunit.Abstractions.ITestOutputHelper testOutputHelper)
+        public CRUDOperationsForProductsFeature(CRUDOperationsForProductsFeature.FixtureData fixtureData, Xunit.ITestOutputHelper testOutputHelper)
         {
             this._testOutputHelper = testOutputHelper;
         }
@@ -92,7 +92,7 @@ namespace Sidio.MailBluster.Integration.Tests.Features
         public void ScenarioInitialize(global::Reqnroll.ScenarioInfo scenarioInfo, global::Reqnroll.RuleInfo ruleInfo)
         {
             testRunner.OnScenarioInitialize(scenarioInfo, ruleInfo);
-            testRunner.ScenarioContext.ScenarioContainer.RegisterInstanceAs<global::Xunit.Abstractions.ITestOutputHelper>(_testOutputHelper);
+            testRunner.ScenarioContext.ScenarioContainer.RegisterInstanceAs<Xunit.ITestOutputHelper>(_testOutputHelper);
         }
         
         public async global::System.Threading.Tasks.Task ScenarioStartAsync()
@@ -119,7 +119,7 @@ namespace Sidio.MailBluster.Integration.Tests.Features
             return new global::Reqnroll.Formatters.RuntimeSupport.FeatureLevelCucumberMessages("Features/Products.feature.ndjson", 5);
         }
         
-        async global::System.Threading.Tasks.Task global::Xunit.IAsyncLifetime.InitializeAsync()
+        async System.Threading.Tasks.ValueTask Xunit.IAsyncLifetime.InitializeAsync()
         {
             try
             {
@@ -129,7 +129,7 @@ namespace Sidio.MailBluster.Integration.Tests.Features
             {
                 try
                 {
-                    ((global::Xunit.IAsyncLifetime)(this)).DisposeAsync();
+                    ((Xunit.IAsyncLifetime)(this)).DisposeAsync();
                 }
                 catch (System.Exception e2)
                 {
@@ -139,12 +139,12 @@ namespace Sidio.MailBluster.Integration.Tests.Features
             }
         }
         
-        async global::System.Threading.Tasks.Task global::Xunit.IAsyncLifetime.DisposeAsync()
+        async System.Threading.Tasks.ValueTask System.IAsyncDisposable.DisposeAsync()
         {
             await this.TestTearDownAsync();
         }
         
-        [global::Xunit.SkippableFactAttribute(DisplayName="Create a product")]
+        [global::Xunit.FactAttribute(DisplayName="Create a product")]
         [global::Xunit.TraitAttribute("FeatureTitle", "CRUD operations for products")]
         [global::Xunit.TraitAttribute("Description", "Create a product")]
         public async global::System.Threading.Tasks.Task CreateAProduct()
@@ -181,7 +181,7 @@ await this.FeatureBackgroundAsync();
             await this.ScenarioCleanupAsync();
         }
         
-        [global::Xunit.SkippableFactAttribute(DisplayName="Update a product")]
+        [global::Xunit.FactAttribute(DisplayName="Update a product")]
         [global::Xunit.TraitAttribute("FeatureTitle", "CRUD operations for products")]
         [global::Xunit.TraitAttribute("Description", "Update a product")]
         public async global::System.Threading.Tasks.Task UpdateAProduct()
@@ -218,7 +218,7 @@ await this.FeatureBackgroundAsync();
             await this.ScenarioCleanupAsync();
         }
         
-        [global::Xunit.SkippableFactAttribute(DisplayName="Delete a product")]
+        [global::Xunit.FactAttribute(DisplayName="Delete a product")]
         [global::Xunit.TraitAttribute("FeatureTitle", "CRUD operations for products")]
         [global::Xunit.TraitAttribute("Description", "Delete a product")]
         public async global::System.Threading.Tasks.Task DeleteAProduct()
@@ -257,15 +257,15 @@ await this.FeatureBackgroundAsync();
         
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Reqnroll", "3.0.0.0")]
         [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-        public class FixtureData : object, global::Xunit.IAsyncLifetime
+        public class FixtureData : object, Xunit.IAsyncLifetime
         {
             
-            async global::System.Threading.Tasks.Task global::Xunit.IAsyncLifetime.InitializeAsync()
+            async System.Threading.Tasks.ValueTask Xunit.IAsyncLifetime.InitializeAsync()
             {
                 await CRUDOperationsForProductsFeature.FeatureSetupAsync();
             }
             
-            async global::System.Threading.Tasks.Task global::Xunit.IAsyncLifetime.DisposeAsync()
+            async System.Threading.Tasks.ValueTask System.IAsyncDisposable.DisposeAsync()
             {
                 await CRUDOperationsForProductsFeature.FeatureTearDownAsync();
             }
