@@ -34,8 +34,8 @@
         <PackageReference Include="Reqnroll" Version="3.3.4" />
         <PackageReference Include="Reqnroll.Microsoft.Extensions.DependencyInjection" Version="3.3.4" />
         <PackageReference Include="Reqnroll.xUnit.v3" Version="3.3.4" />
-        <PackageReference Include="xunit.v3.mtp-v2" Version="3.2.2" />
-        <PackageReference Include="coverlet.MTP" Version="8.0.1" />
+        <PackageReference Include="xunit.v3.mtp-v2" Version="4.0.3" />
+        <PackageReference Include="coverlet.MTP" Version="10.1.1" />
     </ItemGroup>
 
     <ItemGroup>
