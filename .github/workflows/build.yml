@@ -38,7 +38,7 @@ jobs:
       - name: Build
         run: dotnet build --configuration Release
       - name: Test with dotnet
-        run: dotnet test --configuration Release --results-directory-layout per-module --max-parallel-test-modules 1 -- --coverlet --coverlet-output-format cobertura --coverlet-output-format json --coverlet-exclude "[RichardSzalay.MockHttp*]*" --coverlet-exclude-by-attribute System.CodeDom.Compiler.GeneratedCodeAttribute --coverlet-exclude-by-file "**/*.cshtml" --coverlet-exclude-by-file "**/Microsoft.Gen.Logging/**" --coverlet-exclude-by-file "**/*.g.cs"
+        run: dotnet test --configuration Release --results-directory-layout per-module -- --coverlet --coverlet-output-format cobertura --coverlet-output-format json --coverlet-exclude "[RichardSzalay.MockHttp*]*" --coverlet-exclude-by-attribute System.CodeDom.Compiler.GeneratedCodeAttribute --coverlet-exclude-by-file "**/*.cshtml" --coverlet-exclude-by-file "**/Microsoft.Gen.Logging/**" --coverlet-exclude-by-file "**/*.g.cs"
       - name: ReportGenerator
         uses: danielpalme/ReportGenerator-GitHub-Action@v5
         with:
